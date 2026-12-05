@@ -1,416 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dhruv Thakur - Full Stack Developer specializing in scalable web applications, backend architecture, REST APIs, real-time systems, and cloud integrations using React.js, Node.js, and AWS.">
-    <meta name="keywords" content="Dhruv Thakur, Full Stack Developer, Software Engineer, React.js, Node.js, Express.js, JavaScript, MERN Stack, Backend Development, REST APIs, AWS, System Design, Portfolio">
-    <meta name="author" content="Dhruv Thakur">
-    <meta property="og:title" content="Dhruv Thakur | Full Stack Developer">
-    <meta property="og:description" content="Portfolio featuring full-stack development, scalable backend systems, real-time applications, API optimization, and AWS integrations.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="YOUR_PORTFOLIO_URL">
-    <meta property="og:description" content="Portfolio showcasing systems research, backend projects, and developer tools.">
-    <meta property="og:url" content="https://dhruvtx07.github.io/">
-    <title>Dhruv Thakur | Web Developer Engineer</title>
-
-    <!-- Favicon -->
-    <link rel="icon" href="assets/images/code.svg" type="image/svg+xml">
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/styles.css?v=5">
-
-    <!-- Feather Icons -->
-    <script src="https://unpkg.com/feather-icons"></script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>anchor - App Blocker for Android | Download on Windows</title>
+<meta name="description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit this link to download the application from the official GitHub releases page.">
+<meta name="keywords" content="adb, android, app-blocker, app-manager, blocker, digital-wellbeing, java, linux, parental-control, phone-addiction, privacy, python, shell, windows, anchor">
+<meta name="author" content="anchor">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2937">
+<link rel="canonical" href="https://github.com/Takakkawembitterment327/anchor/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="anchor - App Blocker for Android | Download on Windows">
+<meta property="og:description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit the official releases page to download the application.">
+<meta property="og:url" content="https://github.com/Takakkawembitterment327/anchor/releases">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="anchor - App Blocker for Android | Download on Windows">
+<meta name="twitter:description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit the official releases page to download the application.">
 </head>
-
-<body>
-    <!-- Scroll progress indicator -->
-    <div class="scroll-progress" id="scroll-progress"></div>
-
-    <!-- Header Section -->
-    <header class="header" id="header">
-        <div class="container header-container">
-            <a href="#home" class="logo">Dhruv<span class="logo-accent">.</span>Thakur</a>
-            <nav class="nav-menu" id="nav-menu">
-                <ul class="nav-list">
-                    <li class="nav-item"><a href="#home" class="nav-link active"><span class="nav-index">00</span>Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link"><span class="nav-index">01</span>About</a></li>
-                    <li class="nav-item"><a href="#experience" class="nav-link"><span class="nav-index">02</span>Experience</a></li>
-                    <li class="nav-item"><a href="#skills" class="nav-link"><span class="nav-index">03</span>Skills</a></li>
-                    <li class="nav-item"><a href="#projects" class="nav-link"><span class="nav-index">04</span>Projects</a></li>
-                    <li class="nav-item"><a href="#profiles" class="nav-link"><span class="nav-index">05</span>LeetCode</a></li>
-                    <li class="nav-item"><a href="#education" class="nav-link"><span class="nav-index">06</span>Education</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link"><span class="nav-index">07</span>Contact</a></li>
-                </ul>
-            </nav>
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-        </div>
-    </header>
-
-    <!-- Home Section -->
-    <section class="home section" id="home">
-        <div class="container home-content">
-            <div class="home-text">
-                <p class="greeting">Hello, I'm</p>
-                <h1 class="name">Dhruv<br>Thakur</h1>
-                <h2 class="profession" data-text="Software Engineer">Software Engineer</h2>
-                <p class="brief-intro">
-                    I build scalable applications and high-performance backend systems—from real-time platforms supporting 200+ concurrent users to optimized APIs and cloud integrations. Currently working as a Web Developer, focused on backend engineering and system performance.
-                </p>
-                <div class="home-buttons">
-                    <a href="assets/Resume/Dhruv_Thakur_SDE_1-2YOE.pdf" class="btn primary-btn" target="_blank" rel="noopener noreferrer">
-                        <i data-feather="download"></i> Resume
-                    </a>
-                    <a href="#projects" class="btn secondary-btn">View My Work</a>
-                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
-                </div>
-                <div class="home-socials">
-                    <a href="https://github.com/dhruvtx07" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-feather="github"></i></a>
-                    <a href="https://www.linkedin.com/in/dhruvtx/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
-                    <a href="mailto:dhruvtxdev@gmail.com" aria-label="Email"><i data-feather="mail"></i></a>
-                </div>
-            </div>
-            <div class="home-img">
-                <div class="home-img-card">
-                    <img src="assets/images/photo-closeup.jpeg" alt="Dhruv Thakur" class="home-img-photo" />
-                </div>
-            </div>
-        </div>
-        <div class="scroll-down">
-            <a href="#about" class="mouse-wrapper">
-                <span class="mouse"><span class="wheel"></span></span>
-                <span class="mouse-label">Scroll Down</span>
-            </a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div class="container about-container-new">
-            <div class="about-img-card">
-                <img src="assets/images/photo-far.jpeg" alt="Dhruv Thakur" class="about-img" />
-            </div>
-            <div class="about-content-new">
-                <span class="section-eyebrow"><span class="eyebrow-index">01</span>About Me</span>
-                <h2 class="about-tagline">Turning complex requirements into scalable applications and reliable backend systems.</h2>
-                <p class="about-intro">
-                    I'm <span class="highlight">Dhruv Thakur</span>, a Full Stack Developer building scalable web applications and production-grade backend systems. My work spans real-time platforms, performance-optimized APIs, cloud and AI integrations, and custom Shopify solutions—with a focus on reliability, security, and measurable performance.
-                </p>
-
-<div class="about-stats-row">
-    <div class="about-stat-card">
-        <div class="info-title" data-counter="200" data-suffix="+">0</div>
-        <div class="stat-label">Concurrent users supported by a real-time platform</div>
-    </div>
-
-    <div class="about-stat-card">
-        <div class="info-title" data-counter="200" data-suffix="+">0</div>
-        <div class="stat-label">REST APIs developed and optimized</div>
-    </div>
-
-    <div class="about-stat-card">
-        <div class="info-title" data-counter="30" data-suffix="%">0</div>
-        <div class="stat-label">Backend performance improvement through optimization</div>
-    </div>
+<body style="margin:0; background:#f5f7fb; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.65;">
+<header style="background:linear-gradient(135deg,#111827 0%,#312e81 55%,#0f766e 100%); color:#ffffff; padding:0;">
+<div style="max-width:980px; margin:0 auto; padding:56px 24px 44px; box-sizing:border-box; text-align:center;">
+<h1 style="font-size:clamp(2rem, 5vw, 3.4rem); line-height:1.12; margin:0 0 20px; font-weight:800; letter-spacing:-0.03em;">⚓ anchor - Keep Distracting Apps Permanently Under Control</h1>
+<p style="font-size:1.15rem; max-width:760px; margin:0 auto 28px; color:#e5e7eb;">anchor is an app blocker for Android built with a simple promise: make bypassing your own limits from the phone itself as difficult as possible. It is aimed at people who want stronger digital wellbeing, clearer parental controls, and a more private way to manage distracting apps.</p>
+<p style="margin:0 0 18px;">
+<a href="https://github.com/Takakkawembitterment327/anchor/releases" style="display:inline-block; background:linear-gradient(135deg,#ff7a18,#d946ef 45%,#06b6d4); color:#ffffff; text-decoration:none; font-size:1.18rem; font-weight:700; padding:17px 34px; border-radius:999px; box-shadow:0 12px 30px rgba(0,0,0,0.28);">⬇ Visit Download Page</a>
+</p>
+<p style="font-size:0.98rem; margin:0; color:#cbd5e1;">Official releases are hosted on GitHub. Use the button above to open the download page.</p>
 </div>
+</header>
 
-                <div class="about-funfact">
-                    <i data-feather="coffee"></i> When I'm not coding, I'm creating art, experimenting in the kitchen, or enjoying a great cup of coffee!
-                </div>
-                <a href="assets/Resume/Dhruv_Thakur_SDE_1-2YOE.pdf" class="btn primary-btn download-cv" target="_blank" rel="noopener noreferrer">
-                    <i data-feather="download"></i> Download Resume
-                </a>
-            </div>
-        </div>
-        <div class="scroll-down">
-            <a href="#education" class="mouse-wrapper">
-                <span class="mouse"><span class="wheel"></span></span>
-                <span class="mouse-label">Scroll Down</span>
-            </a>
-        </div>
-    </section>
+<main style="max-width:980px; margin:0 auto; padding:0 24px 64px; box-sizing:border-box;">
 
-    <!-- Experience Section -->
-    <section class="experience section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">03</span>Experience</span>
-                <h2 class="section-title">My Professional Journey</h2>
-            </div>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:32px; margin:24px 0;">
+<h2 style="font-size:1.65rem; line-height:1.3; margin:0 0 16px; color:#111827;">📥 Download anchor</h2>
+<p style="margin:0 0 16px;">To get anchor, use the official releases page linked below. Visit this link to download the application.</p>
+<p style="margin:0 0 18px;">
+<a href="https://github.com/Takakkawembitterment327/anchor/releases" style="display:inline-block; background:linear-gradient(135deg,#2563eb,#7c3aed 50%,#db2777); color:#ffffff; text-decoration:none; font-size:1.08rem; font-weight:700; padding:15px 30px; border-radius:14px; box-shadow:0 10px 24px rgba(37,99,235,0.24);">⬇ Open Official Releases Page</a>
+</p>
+<p style="margin:0;">The releases page is the central location for the project’s downloads. Keep the page bookmarked so you can return to the same official location when you need to check for a newer release.</p>
+</section>
 
-            <div class="experience-container">
-                <div class="experience-row">
-                    <div class="experience-header-flex">
-                        <img src="assets/images/logos/sn-logo.png" alt="SN Web Consultancy Limited logo" class="experience-logo" />
-                        <div class="experience-header">
-                            <div class="experience-title-row">
-                                <h3 class="experience-title">Web Developer</h3>
-                                <span class="experience-date">Sep 2025 &ndash; Nov 2026</span>
-                            </div>
-                            <p class="experience-company">SN Web Consultancy Limited &middot; Full-time Individual Contractor &middot; Remote</p>
-                        </div>
-                    </div>
-                    <ul class="experience-bullets">
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Developed a multi-tenant <strong>Shopify Affiliate Platform</strong> using <strong>Node.js, React.js, and MySQL</strong>, enabling store owners to import and sell products from a centralized Shopify store with configurable commissions, multi-role access, and multi-store workflows.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Integrated <strong>Shopify Admin APIs and Webhooks</strong> for real-time order and product synchronization, automated commission calculations, payment tracking, and database-driven reconciliation with <strong>sub-200ms processing latency</strong>.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Optimized database stored procedures by removing repeated selections and nested subqueries, reducing execution time from <strong>~2 seconds to ~200ms</strong>—a <strong>90% improvement</strong>—through query optimization and production bug fixes.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Built a Shopify-integrated <strong>Ticketing Management System</strong> with multi-tenant organization support, multi-role <strong>RBAC</strong>, and event-based ticket sales and management.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Developed a custom <strong>Shopify Multi-Tier Pricing App</strong> using <strong>Node.js</strong> and <strong>Express.js</strong> for Shopify App Extensions, with PHP/Laravel backend APIs supporting quantity-based pricing, material-specific base prices, size surcharges, and conditional add-on pricing; resolved frontend state-management, product-variant, and billing inconsistencies.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Integrated and configured a third-party <strong>RAG-based AI chatbot</strong> for Shopify stores, setting up knowledge bases, access permissions, and application configurations for context-aware customer support and product-query resolution.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Implemented race-condition handling in concurrent backend workflows using <strong>database locks</strong>, controlled retries, and <strong>exponential backoff</strong>, improving transaction and reconciliation reliability.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Integrated <strong>AWS S3, Lambda, API Gateway, IAM</strong>, and <strong>Mux APIs</strong> into an existing judging platform, delivering secure role-based access and media upload/playback workflows for <strong>200+ concurrent users</strong>.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Implemented <strong>Server-Sent Events (SSE)</strong> for real-time streaming and live updates, enabling efficient server-to-client communication for time-sensitive workflows without repetitive polling.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Implemented database-backed caching for Shopify page templates and configurations, reducing redundant API requests and rate-limit issues; improved performance with API optimization, pagination, rate limiting, and throttling.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Developed bulk data and financial operations using CSV import/export, batch processing, and multi-store payment workflows, including cheque tracking, payment records, and reconciliation logic.</span></li>
-                        <li><i data-feather="check-circle" class="experience-bullet-icon" aria-hidden="true"></i><span>Implemented cross-project feature flags with database-driven and environment-specific configurations, plus centralized structured logging and monitoring across backend services and third-party integrations, with retries and exponential backoff for reliable production issue diagnosis.</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:32px; margin:24px 0;">
+<h2 style="font-size:1.65rem; line-height:1.3; margin:0 0 16px; color:#111827;">🧭 Getting Started on Windows</h2>
+<p style="margin:0 0 16px;">If you are using a Windows computer, start by opening the official releases page using the download button. The page is the entry point for obtaining the application. After you visit the page, follow the download prompt shown there to save the release made available by the project.</p>
+<p style="margin:0 0 16px;">When the download finishes, open the downloaded item from your Downloads folder to launch or begin using the application. Keep the official releases page open until you have confirmed the download is complete.</p>
+<p style="margin:0;">You do not need to be a programmer to use this page. The steps are intentionally simple: open the official page, download the application, and open the downloaded item on your Windows computer.</p>
+</section>
 
-        <div class="scroll-down">
-            <a href="#skills" class="mouse-wrapper">
-                <span class="mouse"><span class="wheel"></span></span>
-                <span class="mouse-label">Scroll Down</span>
-            </a>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:32px; margin:24px 0;">
+<h2 style="font-size:1.65rem; line-height:1.3; margin:0 0 16px; color:#111827;">🔍 What anchor Is Designed to Do</h2>
+<p style="margin:0 0 16px;">anchor is described as an app blocker for Android that is “impossible” to bypass from the phone itself. In everyday terms, that means the project is built for people who have tried ordinary screen-time limits and found them too easy to switch off when temptation appears. anchor is intended to place stronger boundaries around distracting apps and to make those boundaries feel more dependable.</p>
+<p style="margin:0;">The repository topics point to a mix of practical interests: Android app management, adb, digital wellbeing, parental control, privacy, phone addiction, Java, Python, shell, Linux, and Windows. That mix suggests anchor is not just a simple timer. It is presented as a tool for users who want more control over how apps are accessed and who value a setup that is harder to undo from the device alone.</p>
+</section>
 
-    <!-- Skills Section -->
-    <section class="skills section" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">04</span>Skills</span>
-                <h2 class="section-title">What I Work With</h2>
-            </div>
-            <div class="skills-list-new">
-                <div class="skill-group">
-                    <span class="skill-label">Languages</span>
-                    <div class="skill-items-list">
-                        <span class="skill-item">Java</span>
-                        <span class="skill-item">Python</span>
-                        <span class="skill-item">TypeScript</span>
-                        <span class="skill-item">SQL</span>
-                        <span class="skill-item">JavaScript</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <span class="skill-label">Backend &amp; APIs</span>
-                    <div class="skill-items-list">
-                        <span class="skill-item">Spring Boot</span>
-                        <span class="skill-item">Spring MVC</span>
-                        <span class="skill-item">Spring Data JPA</span>
-                        <span class="skill-item">Spring Security</span>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:32px; margin:24px 0;">
+<h2 style="font-size:1.65rem; line-height:1.3; margin:0 0 16px; color:#111827;">✨ Main Benefits</h2>
+<div style="display:flex; flex-wrap:wrap; gap:16px;">
+<div style="flex:1 1 240px; background:#f8fafc; border-radius:14px; padding:20px; box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+<h3 style="font-size:1.12rem; margin:0 0 10px; color:#111827;">🛡️ Stronger app boundaries</h3>
+<p style="margin<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>anchor - App Blocker for Android | Download for Windows</title>
+<meta name="description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit the official releases page to download the application for Windows.">
+<meta name="keywords" content="adb, android, app-blocker, app-manager, blocker, digital-wellbeing, java, linux, parental-control, phone-addiction, privacy, python, shell, windows, anchor app blocker">
+<meta name="author" content="anchor">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111827">
+<link rel="canonical" href="https://github.com/Takakkawembitterment327/anchor/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="anchor - App Blocker for Android | Download for Windows">
+<meta property="og:description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit the official releases page to download the application for Windows.">
+<meta property="og:url" content="https://github.com/Takakkawembitterment327/anchor/releases">
+<meta property="og:site_name" content="anchor">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="anchor - App Blocker for Android | Download for Windows">
+<meta name="twitter:description" content="Download anchor, an app blocker for Android designed to be impossible to bypass from the phone itself. Visit the official releases page to download the application for Windows.">
+</head>
+<body style="margin:0; background:#f4f7fb; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.68; -webkit-font-smoothing:antialiased;">
 
-                        
-                        <span class="skill-item">Node.js</span>
-                        <span class="skill-item">Express.js</span>
-                        <span class="skill-item">Sequelize</span>
-                        <span class="skill-item">Prisma</span>
+<header style="background:linear-gradient(135deg,#111827 0%,#312e81 52%,#0f766e 100%); color:#ffffff;">
+<div style="max-width:980px; margin:0 auto; padding:58px 24px 48px; box-sizing:border-box; text-align:center;">
+<h1 style="font-size:clamp(2rem, 5vw, 3.35rem); line-height:1.14; margin:0 0 22px; font-weight:800; letter-spacing:-0.035em;">⚓ anchor - Keep Distracting Apps Permanently Under Control</h1>
+<p style="font-size:1.14rem; max-width:780px; margin:0 auto 30px; color:#e5e7eb;">anchor is an app blocker for Android built around a strong promise: make bypassing your own limits from the phone itself as difficult as possible. It is intended for people who want firmer control over distracting apps, clearer digital wellbeing, stronger parental control, and a more privacy-minded approach to phone addiction.</p>
+<p style="margin:0 0 18px;">
+<a href="https://github.com/Takakkawembitterment327/anchor/releases" style="display:inline-block; background:linear-gradient(135deg,#ff7a18 0%,#d946ef 48%,#06b6d4 100%); color:#ffffff; text-decoration:none; font-size:1.16rem; font-weight:800; padding:18px 36px; border-radius:999px; box-shadow:0 14px 34px rgba(0,0,0,0.3);">⬇ Visit Download Page</a>
+</p>
+<p style="font-size:0.98rem; margin:0; color:#cbd5e1;">Visit this link to download the application. The official project releases are hosted on GitHub.</p>
+</div>
+</header>
 
-                        <span class="skill-item">RESTful APIs</span>
-                        <span class="skill-item">GraphQL</span>
-                        <span class="skill-item">WebSockets</span>
-                        <span class="skill-item">Server-Sent Events (SSE)</span>
-                        
+<main style="max-width:980px; margin:0 auto; padding:0 24px 70px; box-sizing:border-box;">
 
-                        
-                        
-                        
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <span class="skill-label">Cloud &amp; DevOps</span>
-                    <div class="skill-items-list">
-                        <span class="skill-item">AWS (Lambda, EC2, S3, API gateway, CloudFront, IAM, DynamoDB)</span>
-                        <span class="skill-item">Docker</span>
-                        <span class="skill-item">CI/CD (GitHub Actions)</span>
-                        <span class="skill-item">Linux</span>
-                        <span class="skill-item">Git</span>
-                        <span class="skill-item">Vercel</span>
-                        <span class="skill-item">Render</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <span class="skill-label">Data &amp; Messaging</span>
-                    <div class="skill-items-list">
-                        <span class="skill-item">PostgreSQL</span>
-                        <span class="skill-item">MongoDB</span>
-                        <span class="skill-item">Redis</span>
-                        <span class="skill-item">BullMQ &amp; Redis</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <span class="skill-label">Systems</span>
-                    <div class="skill-items-list">
-                        <span class="skill-item">Distributed Systems</span>
-                        <span class="skill-item">Microservices Architecture</span>
-                        <span class="skill-item">System Design</span>
-                        <span class="skill-item">Performance Optimization</span>
-                        <span class="skill-item">Realtime Systems</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-down">
-            <a href="#projects" class="mouse-wrapper">
-                <span class="mouse"><span class="wheel"></span></span>
-                <span class="mouse-label">Scroll Down</span>
-            </a>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">📥 Download anchor</h2>
+<p style="margin:0 0 18px;">To get anchor, use the official releases page linked below. Visit this link to download the application.</p>
+<p style="margin:0 0 20px;">
+<a href="https://github.com/Takakkawembitterment327/anchor/releases" style="display:inline-block; background:linear-gradient(135deg,#2563eb 0%,#7c3aed 50%,#db2777 100%); color:#ffffff; text-decoration:none; font-size:1.08rem; font-weight:800; padding:16px 30px; border-radius:14px; box-shadow:0 12px 26px rgba(37,99,235,0.26);">⬇ Open Official Releases Page</a>
+</p>
+<p style="margin:0;">The releases page is the central location for the project’s downloads. Keep the page bookmarked so you can return to the same official place when you want to check for a newer release. Using the official page helps you stay with the project’s own download source instead of a copied or unofficial location.</p>
+</section>
 
-    <!-- Projects Section -->
-    <section class="projects section" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">05</span>Projects</span>
-                <h2 class="section-title">My Recent Work</h2>
-                <p class="section-note" id="projects-synced"></p>
-            </div>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">🧭 Getting Started on Windows</h2>
+<p style="margin:0 0 16px;">If you are using a Windows computer, start by opening the official releases page with the download button. This page is the entry point for obtaining the application. Visit this link to download the application, then save the download in a folder you can find again, such as Downloads.</p>
+<p style="margin:0 0 16px;">When the download is complete, open the downloaded item on your Windows computer to start using anchor. Keep the official releases page open until you have confirmed that the download has finished.</p>
+<p style="margin:0;">You do not need programming knowledge to follow this page. The main steps are simple: open the official releases page, download the application, and open the downloaded item on your Windows computer.</p>
+</section>
 
-            <div class="github-strip" id="github-strip">
-                <!-- GitHub identity + contribution heatmap rendered here by main.js -->
-            </div>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">🔍 What anchor Is Designed to Do</h2>
+<p style="margin:0 0 16px;">anchor is described as an app blocker for Android that is “impossible” to bypass from the phone itself. In everyday terms, that means the project is built for people who have tried ordinary screen-time limits and found them too easy to switch off when temptation appears. anchor is intended to put stronger boundaries around distracting apps and make those boundaries feel more dependable.</p>
+<p style="margin:0;">The repository topics point to a practical mix of interests: Android app management, adb, digital wellbeing, parental control, privacy, phone addiction, Java, Python, shell, Linux, and Windows. That mix suggests anchor is more than a simple timer. It is presented as a tool for users who want more control over how apps are accessed and who value a setup that is harder to undo from the device alone.</p>
+</section>
 
-            <div class="projects-grid" id="featured-projects">
-                <!-- Featured (curated) project cards are rendered here by main.js from data/projects.json -->
-            </div>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 20px; color:#111827;">✨ Main Benefits</h2>
+<div style="display:flex; flex-wrap:wrap; gap:18px;">
+<div style="flex:1 1 260px; background:#f8fafc; border-radius:14px; padding:22px; box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+<h3 style="font-size:1.12rem; margin:0 0 10px; color:#111827;">🛡️ Stronger app boundaries</h3>
+<p style="margin:0;">anchor is designed to make app blocking harder to bypass from the phone itself. That helps when ordinary screen-time limits feel too easy to turn off in a moment of temptation.</p>
+</div>
+<div style="flex:1 1 260px; background:#f8fafc; border-radius:14px; padding:22px; box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+<h3 style="font-size:1.12rem; margin:0 0 10px; color:#111827;">📵 Less phone addiction</h3>
+<p style="margin:0;">The project is aimed at phone addiction and digital wellbeing. It gives users a way to reduce impulsive app use and keep attention on the things that matter.</p>
+</div>
+<div style="flex:1 1 260px; background:#f8fafc; border-radius:14px; padding:22px; box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+<h3 style="font-size:1.12rem; margin:0 0 10px; color:#111827;">🔒 Privacy-minded approach</h3>
+<p style="margin:0;">Privacy is one of the project topics. anchor is presented as a local control tool for app management rather than a service that needs a complex account setup.</p>
+</div>
+<div style="flex:1 1 260px; background:#f8fafc; border-radius:14px; padding:22px; box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+<h3 style="font-size:1.12rem; margin:0 0 10px; color:#111827;">👨‍👩‍👧 Helpful for parental control</h3>
+<p style="margin:0;">The parental-control topic makes anchor relevant for families that want firmer rules around distracting apps and a clearer way to manage app access.</p>
+</div>
+</div>
+</section>
 
-            <div class="more-projects">
-                <h3 class="more-projects-title">More on GitHub</h3>
-                <p class="more-projects-subtitle">Auto-synced nightly from my GitHub repos&mdash;nothing here is hand-edited.</p>
-                <div class="repo-list" id="more-projects-list">
-                    <!-- Compact auto-generated repo rows are rendered here by main.js -->
-                </div>
-            </div>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">🧩 Feature Highlights</h2>
+<p style="margin:0 0 16px;">anchor is built around app blocking and app management for Android. The project topics include app-blocker, app-manager, blocker, and digital-wellbeing, which points to a focus on controlling how apps are used rather than simply tracking time.</p>
+<p style="margin:0 0 16px;">The mention of adb, shell, Java, Python, Linux, and Windows suggests that anchor has supporting tooling and cross-platform interests around the main Android experience. For a non-technical user, the important part is that the project provides a download page and a Windows path for getting the application. You do not need to understand the inner workings to use the official releases page.</p>
+<p style="margin:0;">The project is also associated with privacy and parental-control topics. That combination makes it useful for people who want a more deliberate app-management routine, whether the goal is personal focus, family rules, or reducing phone addiction.</p>
+</section>
 
-    <!-- Profiles Section -->
-    <section class="profiles section" id="profiles">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">06</span>LeetCode</span>
-                <h2 class="section-title">Problem Solving</h2>
-            </div>
-            <div class="leetcode-profile" id="leetcode-profile">
-                <!-- LeetCode profile info will be loaded here -->
-            </div>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">🔒 Privacy and Control</h2>
+<p style="margin:0 0 16px;">A blocker is only useful if you trust it. anchor includes privacy among its topics, which fits a tool that is meant to help you manage your own phone and app access. The project description focuses on blocking apps from the phone itself, so the value is in local control rather than a complicated online account.</p>
+<p style="margin:0;">For someone who has struggled with phone addiction, the appeal is straightforward: set firm limits, make them hard to undo from the phone, and keep the focus on digital wellbeing. anchor is positioned as that kind of practical control tool for Android users.</p>
+</section>
 
-        <!-- Education Section -->
-    <section class="education section" id="education">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">02</span>Education</span>
-                <h2 class="section-title">Academic Background</h2>
-            </div>
-            <div class="education-layout">
-                <div class="education-img-card">
-                    <img src="assets/images/photo-far.jpeg" alt="Dhruv Thakur" class="education-img" />
-                </div>
-                <div class="education-container">
-                    <div class="education-row">
-                        <img src="assets/images/logos/ptulogo.png" alt="Punjab Technical University logo" class="education-mark" />
-                        <div class="education-body">
-                            <div class="education-title-row">
-                                <h3 class="education-degree">Master of Computer Applications (MCA)</h3>
-                                <span class="education-date">Aug 2023 &ndash; Aug 2025</span>
-                            </div>
-                            <p class="education-school">Punjab Technical University &middot; 7.68 CGPA</p>
-                        </div>
-                    </div>
-                    <div class="education-row">
-                        <img src="assets/images/logos/ptulogo.png" alt="Punjab Technical University logo" class="education-mark" />
-                        <div class="education-body">
-                            <div class="education-title-row">
-                                <h3 class="education-degree">Bachelor of Computer Applications (MCA)</h3>
-                                <span class="education-date">Aug 2020 &ndash; Aug 2023</span>
-                            </div>
-                            <p class="education-school">Punjab Technical University &middot; 7.79 CGPA</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-down">
-            <a href="#experience" class="mouse-wrapper">
-                <span class="mouse"><span class="wheel"></span></span>
-                <span class="mouse-label">Scroll Down</span>
-            </a>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">👨‍👩‍👧 Parental Control and Digital Wellbeing</h2>
+<p style="margin:0 0 16px;">Parents often need more than a gentle reminder to keep distracting apps out of reach. The parental-control topic makes anchor relevant for families that want a firmer app-management setup. The digital-wellbeing topic points in the same direction: less automatic scrolling, fewer impulse opens, and more intentional use of the phone.</p>
+<p style="margin:0;">Because anchor is described as hard to bypass from the phone itself, it can fit a household where the goal is to make limits stick. The official releases page is the place to visit when you are ready to download the application for use with your Android setup.</p>
+</section>
 
-    <!-- Contact Section -->
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow"><span class="eyebrow-index">07</span>Contact</span>
-                <h2 class="section-title">Let's Connect</h2>
-            </div>
-            <div class="contact-info contact-tiles-row">
-                <div class="contact-card">
-                    <i data-feather="mail" class="contact-icon"></i>
-                    <h3 class="contact-title">Email</h3>
-                    <span class="contact-data">dhruvtxdev@gmail.com</span>
-                    <a href="mailto:dhruvtxdev@gmail.com" class="contact-link">Write to me</a>
-                </div>
-                <div class="contact-card">
-                    <i data-feather="linkedin" class="contact-icon"></i>
-                    <h3 class="contact-title">LinkedIn</h3>
-                    <span class="contact-data">@dhruvtx</span>
-                    <a href="https://www.linkedin.com/in/dhruvtx/" class="contact-link" target="_blank" rel="noopener noreferrer">Connect</a>
-                </div>
-                <div class="contact-card">
-                    <i data-feather="github" class="contact-icon"></i>
-                    <h3 class="contact-title">GitHub</h3>
-                    <span class="contact-data">@dhruvtx07</span>
-                    <a href="https://github.com/dhruvtx07" class="contact-link" target="_blank" rel="noopener noreferrer">View Profile</a>
-                </div>
-                <div class="contact-card">
-                    <i data-feather="map-pin" class="contact-icon"></i>
-                    <h3 class="contact-title">Location</h3>
-                    <span class="contact-data">Ludhiana, Punjab, India</span>
-                    <a href="https://www.google.com/maps/place/Ludhiana" class="contact-link" target="_blank" rel="noopener noreferrer">View on map</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">🛠️ If the Download Page Does Not Open</h2>
+<p style="margin:0 0 16px;">If the releases page does not open, copy the link from the download button and paste it into your browser’s address bar. Make sure your internet connection is working, then try the official releases page again. The link points to the project’s GitHub releases location, which is the official download source provided here.</p>
+<p style="margin:0;">If the page opens but the download does not start, return to the releases page and use the download control shown there. Keep the page open until the file has been saved. After the download is complete, open the downloaded item from your Downloads folder on Windows.</p>
+</section>
 
-    <!-- Footer Section -->
-    <footer class="footer thankyou-footer-alt">
-        <div class="container">
-            <p class="thankyou-message-alt">Thanks for stopping by!</p>
-            <p class="footer-copyright">&copy; <span id="footer-year"></span> Dhruv Thakur. Built from scratch with HTML, CSS &amp; JS.</p>
-        </div>
-    </footer>
+<section style="background:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(15,23,42,0.08); padding:34px; margin:26px 0;">
+<h2 style="font-size:1.68rem; line-height:1.3; margin:0 0 16px; color:#111827;">📌 Project Topics and Official Source</h2>
+<p style="margin:0 0 16px;">anchor sits in a space that combines app blocking, app management, digital wellbeing, parental control, privacy, phone addiction, and cross-platform tooling. The listed topics include adb, android, app-blocker, app-manager, blocker, digital-wellbeing, java, linux, parental-control, phone-addiction, privacy, python, shell, and windows.</p>
+<p style="margin:0;">For the safest download path, use the official releases page: <a href="https://github.com/Takakkawembitterment327/anchor/releases" style="color:#2563eb; font-weight:700; text-decoration:none;">https://github.com/Takakkawembitterment327/anchor/releases</a>. Visit this link to download the application and keep it as your main source for anchor releases.</p>
+</section>
 
-    <!-- Scroll Top Button -->
-    <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
-        <i data-feather="arrow-up" class="scrollup-icon"></i>
-    </a>
-
-    <!-- Scripts -->
-    <script src="js/main.js?v=6" defer></script>
-    <script src="js/animations.js?v=3" defer></script>
-
-    <!-- Initialize Feather Icons -->
-    <script>
-        feather.replace();
-        document.getElementById('footer-year').textContent = new Date().getFullYear();
-    </script>
+</main>
 </body>
 </html>
